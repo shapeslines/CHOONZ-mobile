@@ -1,7 +1,8 @@
+const base = require('./eslint.base.cjs');
 const { defineConfig, globalIgnores } = require('eslint/config');
 const expoConfig = require('eslint-config-expo/flat');
 
-module.exports = defineConfig([
+module.exports = defineConfig([...base, 
   globalIgnores(['dist/*', '.expo/*', 'coverage/*']),
   expoConfig,
   {
