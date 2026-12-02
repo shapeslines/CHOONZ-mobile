@@ -1,0 +1,12 @@
+{
+  "schema": "grom.lint-config/v1",
+  "profiles": [
+    "standard"
+  ],
+  "ignore_paths": [
+    "node_modules/**",
+    "dist/**",
+    ".expo/**"
+  ],
+  "fail_on": "error"
+}
